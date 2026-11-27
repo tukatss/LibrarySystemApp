@@ -1,0 +1,6 @@
+{
+  "LibraryName": "Городская Библиотека",
+  "LogFilePath": "library_activity.log",
+  "MaxBooksPerHall": 10,
+  "ExportFilePath": "catalog_export.xml"
+}

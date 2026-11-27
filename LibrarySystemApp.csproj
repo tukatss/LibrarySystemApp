@@ -4,7 +4,19 @@
     <OutputType>Exe</OutputType>
     <TargetFramework>net9.0</TargetFramework>
     <ImplicitUsings>enable</ImplicitUsings>
-    <Nullable>enable</Nullable>
+    <Nullable>disable</Nullable>
   </PropertyGroup>
 
+  <ItemGroup>
+    <None Update="library_config.json">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </None>
+  </ItemGroup>
+
+  <ItemGroup>
+    <Compile Remove="LibrarySystem.Tests/**/*.cs" />
+    <Compile Remove="LibrarySystem.Tests/obj/**/*.cs" />
+    <Compile Remove="LibrarySystem.Tests/bin/**/*.cs" />
+  </ItemGroup>
+  
 </Project>
